@@ -5,7 +5,7 @@ This lab introduces Docker and Docker Compose by having you containerize a
 real, multi-service application. You will package three components: Apache,
 Flask, and MariaDB. These will be packaged into separate containers and wired together so they function as a complete application.
 
-The application code and scaffolding are provided. Your job is to complete the Dockerfiles, verify the stack runs correctly, and document your work below.
+The application code and scaffolding are provided. The job is to complete the Dockerfiles, verify the stack runs correctly, and document the work below.
 
 > **Directions and explanations for this lab are on the repository Wiki.**
 > Refer to the Wiki pages for step-by-step instructions.
